@@ -37,6 +37,7 @@
 - [Telegram API](https://core.telegram.org/)
 - [Facebbok messenger API](https://developers.facebook.com/docs/messenger-platform/introduction)
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
+- [XFeedAPI](https://xfeedapi.com/zh/docs) - 公開 X（Twitter）唯讀資料 API、即時監控（Webhook / SSE / WebSocket）與託管 MCP，提供免費試用與按量計費。
 
 ### 圖片類
 
